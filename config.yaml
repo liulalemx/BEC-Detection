@@ -1,0 +1,9 @@
+seed: 42
+chunksize: 5000
+use_embeddings: false
+embedding_model: "all-MiniLM-L6-v2"
+pca_dims: 30
+rf:
+  n_estimators: 200
+  max_depth: 12
+test_size: 0.20
